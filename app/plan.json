@@ -1,0 +1,245 @@
+{
+  "project": "Coleta Certa em Araripina",
+  "start": "2026-12-07",
+  "end": "2027-01-15",
+  "recess_start": "2026-12-23",
+  "recess_end": "2027-01-02",
+  "resume": "2027-01-04",
+  "business_days": 21,
+  "cycle_count": 4,
+  "executor": "Em análise",
+  "departments": [
+    {
+      "id": "sema",
+      "name": "Meio Ambiente",
+      "full_name": "Secretaria de Meio Ambiente",
+      "color": "#42762c"
+    },
+    {
+      "id": "infra",
+      "name": "Infraestrutura",
+      "full_name": "Secretaria de Infraestrutura",
+      "color": "#5b51a4"
+    },
+    {
+      "id": "coleta",
+      "name": "Coleta Certa",
+      "full_name": "Coleta Certa",
+      "color": "#0076df"
+    }
+  ],
+  "cycles": [
+    {
+      "id": 1,
+      "title": "Consulta e análise das alternativas de coleta",
+      "start": "2026-12-07",
+      "end": "2026-12-10",
+      "meeting": "2026-12-10"
+    },
+    {
+      "id": 2,
+      "title": "Diagnóstico comparativo dos cenários",
+      "start": "2026-12-11",
+      "end": "2026-12-17",
+      "meeting": "2026-12-17"
+    },
+    {
+      "id": 3,
+      "title": "Modelos por cenário e preparação do piloto",
+      "start": "2026-12-18",
+      "end": "2027-01-07",
+      "meeting": "2027-01-07"
+    },
+    {
+      "id": 4,
+      "title": "Validação dos cenários e entrega final",
+      "start": "2027-01-08",
+      "end": "2027-01-15",
+      "meeting": "2027-01-14"
+    }
+  ],
+  "activities": [
+    {
+      "id": "c1-sema",
+      "cycle": 1,
+      "department": "sema",
+      "title": "Consultar alguns catadores e subsidiar a escolha entre as alternativas.",
+      "purpose": "Conhecer volume, renda, celular e interesse.",
+      "deliverables": [
+        "Relatório da consulta pública exploratória com alguns catadores: quantidade de pessoas ouvidas, datas, locais e síntese das respostas, sem cadastro individual ou levantamento censitário.",
+        "Volume mensal declarado, em kg/mês, e renda mensal obtida; variações entre os meses e materiais coletados, quando informados.",
+        "Levantamento da facilidade de uso do celular: acesso ao aparelho e à internet, uso de aplicativos, dificuldades e necessidade de apoio.",
+        "Síntese do interesse em trabalhar no projeto por remuneração ainda a definir: disponibilidade, expectativa de pagamento, frequência preferida e dúvidas. Registro de eventual decisão ou da pendência municipal na reunião de 10/12."
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-10"
+    },
+    {
+      "id": "c1-infra",
+      "cycle": 1,
+      "department": "infra",
+      "title": "Levantar equipe, frota e triagem e comparar os meios das duas alternativas.",
+      "purpose": "Subsidiar a decisão municipal.",
+      "deliverables": [
+        "Ficha inicial da triagem: localização, estrutura, equipamentos, equipe, funcionamento e registros fotográficos.",
+        "Relação da equipe e dos veículos disponíveis, áreas atendidas, rotas existentes e limitações para transportar recicláveis.",
+        "Comparação das alternativas catadores e limpeza urbana: meios de transporte, disponibilidade, custos preliminares e necessidades de EPIs.",
+        "Indicação dos agentes, meios e custos previstos para coletar, pesar na residência e transportar em cada cenário; repesagem e triagem municipais comuns às alternativas."
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-10"
+    },
+    {
+      "id": "c1-coleta",
+      "cycle": 1,
+      "department": "coleta",
+      "title": "Liderar a estruturação, abrir os fluxos por cenário e iniciar a gestão de riscos.",
+      "purpose": "Preparar o projeto sem presumir o executor.",
+      "deliverables": [
+        "Plano de estruturação do projeto de ponta a ponta: escopo, atores, decisões, atividades, dependências e agenda das quatro reuniões.",
+        "Roteiro e planilha da consulta aos catadores: volume e renda mensal, celular, disponibilidade e interesse por remuneração a definir; orientação à Prefeitura para o levantamento.",
+        "Mapa inicial dos fluxos operacional, financeiro, de dados e contratual, incluindo a comparação catadores ou limpeza urbana.",
+        "Registro inicial de riscos de todos os elos, com medidas preventivas e responsáveis. Relatório executivo de 10/12 ao Município, preparado também para apresentação à Neoenergia, e ata das decisões."
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-10"
+    },
+    {
+      "id": "c2-sema",
+      "cycle": 2,
+      "department": "sema",
+      "title": "Consolidar a consulta e as condições de cada cenário; levantar compradores.",
+      "purpose": "Comparar participação e destinos dos materiais.",
+      "deliverables": [
+        "Síntese agregada da consulta aos catadores: volume e renda mensal, celular, disponibilidade e interesse por remuneração a definir; sem cadastro ou extrapolação para todo o Município.",
+        "Condições de pagamento esperadas, como subsídio exclusivo ao cenário A — catadores; na alternativa B — limpeza urbana, registro das questões de inclusão e comunicação, sem presumir contratação de catadores.",
+        "Cadastro de compradores, materiais, preços, capacidade, frete, prazo de pagamento e documentos fornecidos, comum aos dois cenários.",
+        "Fichas de origem, intermediários, destinos e rejeitos para o Coleta Certa desenhar ambas as alternativas; dúvidas e informações pendentes identificadas."
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-17"
+    },
+    {
+      "id": "c2-infra",
+      "cycle": 2,
+      "department": "infra",
+      "title": "Medir a triagem e comparar rotas, equipes, frota e custos dos dois cenários.",
+      "purpose": "Dimensionar ambas as alternativas.",
+      "deliverables": [
+        "Inventário comum da triagem: áreas, água, energia, balanças, equipamentos, equipe, capacidade e documentos de ambiente e segurança disponíveis.",
+        "Levantamento das rotas, bairros, frequência, veículos, equipe, ociosidade e volumes atuais, com fonte e limitações.",
+        "Quadro de recursos para cada cenário: A — meios disponíveis aos catadores e necessidades adicionais; B — equipe e frota da limpeza urbana e possibilidade de alocação.",
+        "Orçamentos comparáveis por alternativa: pessoal ou serviços, transporte, combustível, manutenção, EPIs e triagem; custos existentes e incrementais separados, sem escolher o executor."
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-17"
+    },
+    {
+      "id": "c2-coleta",
+      "cycle": 2,
+      "department": "coleta",
+      "title": "Detalhar os fluxos, riscos e modelos por cenário e apresentar o comparativo.",
+      "purpose": "Subsidiar a escolha sem antecipá-la.",
+      "deliverables": [
+        "Diagnóstico comparativo da consulta, compradores, rotas, triagem e custos, com fontes, lacunas e necessidades de apoio no celular.",
+        "Primeira versão de cada fluxo nos dois cenários: etapas, agentes previstos, entradas, saídas, registros, dados, recursos, decisões e exceções; indicação das partes comuns.",
+        "Comparativo financeiro: A — proposta preliminar de remuneração dos catadores; B — custo da equipe e frota municipais. Serviços do Coleta Certa e venda dos materiais separados em ambos.",
+        "Matriz de riscos e mitigação por cenário, incluindo a indefinição do executor; relatório executivo de 17/12 com alternativas e decisões pendentes para Município e Neoenergia."
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-17"
+    },
+    {
+      "id": "c3-sema",
+      "cycle": 3,
+      "department": "sema",
+      "title": "Avaliar condições municipais, custos e instrumentos de ambas as alternativas.",
+      "purpose": "Preparar a decisão de execução e custeio.",
+      "deliverables": [
+        "Nota municipal por cenário: A — condições para eventual contratação e remuneração dos catadores, base de cálculo, despesas, comprovação e recursos; B — alocação de equipe e frota da limpeza urbana, capacidade e custo orçamentário.",
+        "Registro de 07/01: decisão municipal, se tomada, ou questões pendentes; remuneração dos catadores permanece proposta enquanto o cenário A não for escolhido e formalizado.",
+        "Encaminhamentos à Procuradoria sobre as minutas de cada alternativa, sem pressupor contratação; avaliação do território, público e comunicação do piloto.",
+        "Devolutiva da consulta sobre hipóteses de pagamento e condições de participação, sem anunciar contratação; informações para os instrumentos do cidadão e de dados pessoais."
+      ],
+      "start": "2026-12-18",
+      "end": "2027-01-07"
+    },
+    {
+      "id": "c3-infra",
+      "cycle": 3,
+      "department": "infra",
+      "title": "Validar os dois desenhos operacionais e as condições para eventual teste.",
+      "purpose": "Identificar viabilidade e recursos por cenário.",
+      "deliverables": [
+        "Informações e revisão dos dois desenhos operacionais do Coleta Certa: agente que coleta, pesa na residência e transporta previsto em cada alternativa.",
+        "Dados comuns de recebimento, repesagem municipal, divergências, triagem, lotes, armazenamento, venda e rejeitos, preservando os registros de origem.",
+        "Planilhas de pessoal, veículos, equipamentos, combustível, EPIs e capacidade em cada cenário; recursos disponíveis, adicionais e respectivas despesas.",
+        "Plano de verificação por alternativa: dados, equipe, meios e capacitação necessários. Teste de campo depende de escolha municipal e condições operacionais; sem definição, prever análise documental e simulação."
+      ],
+      "start": "2026-12-18",
+      "end": "2027-01-07"
+    },
+    {
+      "id": "c3-coleta",
+      "cycle": 3,
+      "department": "coleta",
+      "title": "Concluir o projeto e a mitigação nos dois cenários e apresentar os relatórios.",
+      "purpose": "Manter alternativas completas para decisão.",
+      "deliverables": [
+        "Projeto de ponta a ponta em duas alternativas: fluxogramas e procedimentos de materiais, dados, desconto, custeio e execução, com atividades comuns e diferenças por agente.",
+        "Modelos financeiros e instrumentos de ambos: remuneração proposta dos catadores no cenário A; custo da limpeza urbana no B; serviços do Coleta Certa e receita dos materiais separados, para revisão competente.",
+        "Integração e conciliação comuns, com perfis de acesso, registros e capacitação adequados ao agente previsto em cada cenário; plano do piloto condicionado à decisão municipal.",
+        "Plano de mitigação por alternativa, incluindo risco de indefinição do executor, contingências e riscos residuais.",
+        "Relatório de 07/01 ao Município e à Neoenergia: comparação, decisões tomadas, pendências e condições para eventual teste."
+      ],
+      "start": "2026-12-18",
+      "end": "2027-01-07"
+    },
+    {
+      "id": "c4-sema",
+      "cycle": 4,
+      "department": "sema",
+      "title": "Analisar os dois cenários e registrar decisão municipal ou pendências.",
+      "purpose": "Concluir a avaliação sem presumir executor.",
+      "deliverables": [
+        "Parecer técnico-administrativo municipal sobre as duas alternativas, com condições de participação, custeio, inclusão e encaminhamentos necessários; sem presumir contratação dos catadores ou alocação da limpeza urbana.",
+        "Registro da decisão, se houver, ou das pendências para escolha do executor; proposta de remuneração restrita ao cenário A e custo da equipe municipal ao B.",
+        "Relatório final da consulta e das devolutivas: interesse condicionado aos termos apresentados, sem cadastro ou formalização de contratação nesta etapa.",
+        "Documentos de compradores, orientações ao cidadão e decisões de 14/01, com ações futuras separadas por cenário."
+      ],
+      "start": "2027-01-08",
+      "end": "2027-01-15"
+    },
+    {
+      "id": "c4-infra",
+      "cycle": 4,
+      "department": "infra",
+      "title": "Conferir ambas as alternativas; testar em campo somente após decisão e condições.",
+      "purpose": "Validar cenários e distinguir estimativas de resultados reais.",
+      "deliverables": [
+        "Verificação comparativa de capacidade, rotas, agentes, veículos, pesagem, repesagem, triagem e custos das duas alternativas.",
+        "Se houver escolha e condições suficientes: relatório do teste de campo autorizado, com equipe utilizada e resultados reais. Sem definição: relatório da análise documental e simulação dos dois cenários, com hipóteses e limitações explícitas.",
+        "Orçamentos e planos operacionais por alternativa, necessidades de EPIs, equipamentos, equipe e adequações, com responsáveis e prazos propostos.",
+        "Registros de falhas, evidências de mitigação e sugestões para os fluxos e a capacitação, distinguindo dados medidos e estimados; sem créditos reais de energia."
+      ],
+      "start": "2027-01-08",
+      "end": "2027-01-15"
+    },
+    {
+      "id": "c4-coleta",
+      "cycle": 4,
+      "department": "coleta",
+      "title": "Consolidar fluxos, modelos, riscos e relatórios por alternativa; entregar em 15/01.",
+      "purpose": "Concluir o projeto com a escolha ou a pendência explícita.",
+      "deliverables": [
+        "Relatório integrado de validação dos dois cenários, distinguindo testes de campo autorizados, análises documentais e simulações; pesos e resultados estimados identificados como hipóteses.",
+        "Versões finais dos fluxos, modelos financeiros, instrumentos, integração, capacitação e riscos por alternativa; se houver decisão municipal, identificar a opção escolhida e preservar o comparativo.",
+        "Relatório de mitigação: medidas, evidências, pendências, contingências e riscos residuais, inclusive falta de decisão sobre o executor.",
+        "Relatórios e apresentações ao Município e à Neoenergia com custos, opções e decisões solicitadas. Sem escolha, entregar ambos os desenhos e as condições para seleção.",
+        "Entrega em 15/01: projeto e evidências em PDF e formatos editáveis, sem declarar contratação ou operação iniciada."
+      ],
+      "start": "2027-01-08",
+      "end": "2027-01-15"
+    }
+  ]
+}

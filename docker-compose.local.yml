@@ -1,0 +1,5 @@
+# Uso direto na VPS, fora do proxy do Coolify, ou teste local.
+services:
+  painel:
+    ports:
+      - "127.0.0.1:8000:8000"

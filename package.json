@@ -1,0 +1,7 @@
+{
+  "name": "coleta-certa-painel",
+  "private": true,
+  "scripts": {
+    "dev": "python scripts/dev.py"
+  }
+}
